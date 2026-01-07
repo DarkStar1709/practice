@@ -1,0 +1,50 @@
+{
+  "compilerOptions": {
+    /* TypeScript Compiler Options for Production-Level Node.js Application */
+    
+    /* Language and Environment */
+    "target": "ES2022",                        /* Modern ECMAScript target for Node.js 18+ */
+    "lib": ["ES2022"],                         /* Include ES2022 library */
+    "module": "NodeNext",                      /* Use NodeNext for ESM compatibility */
+    "moduleResolution": "NodeNext",            /* Module resolution strategy for ESM */
+    
+    /* Emit */
+    "outDir": "./dist",                        /* Output directory for compiled JavaScript */
+    "rootDir": "./src",                        /* Root directory of source files */
+    "declaration": true,                       /* Generate .d.ts declaration files */
+    "declarationMap": true,                    /* Create sourcemaps for declarations */
+    "sourceMap": true,                         /* Create source map files for debugging */
+    "removeComments": false,                   /* Preserve comments in output */
+    
+    /* Interop Constraints */
+    "esModuleInterop": true,                   /* Enable interop between CommonJS and ESM */
+    "allowSyntheticDefaultImports": true,      /* Allow default imports from non-ESM modules */
+    "forceConsistentCasingInFileNames": true,  /* Ensure consistent casing in imports */
+    
+    /* Type Checking - Strict Mode for Production Quality */
+    "strict": true,                            /* Enable all strict type-checking options */
+    "noImplicitAny": true,                     /* Error on expressions with implied 'any' type */
+    "strictNullChecks": true,                  /* Strict null and undefined checking */
+    "strictFunctionTypes": true,               /* Strict function type checking */
+    "strictBindCallApply": true,               /* Strict bind, call, and apply methods */
+    "strictPropertyInitialization": true,      /* Strict property initialization in classes */
+    "noImplicitThis": true,                    /* Error on 'this' expressions with implied 'any' */
+    "useUnknownInCatchVariables": true,        /* Default catch clause variables to 'unknown' */
+    "alwaysStrict": true,                      /* Parse in strict mode and emit "use strict" */
+    "noUnusedLocals": true,                    /* Error on unused local variables */
+    "noUnusedParameters": true,                /* Error on unused parameters */
+    "exactOptionalPropertyTypes": false,       /* Disabled for library compatibility */
+    "noImplicitReturns": true,                 /* Error on code paths not returning a value */
+    "noFallthroughCasesInSwitch": true,        /* Error for fallthrough cases in switch */
+    "noUncheckedIndexedAccess": false,         /* Disabled for cleaner code with params */
+    "noImplicitOverride": true,                /* Require 'override' modifier for overrides */
+    "noPropertyAccessFromIndexSignature": false, /* Disabled for Mongoose compatibility */
+    
+    /* Completeness */
+    "skipLibCheck": true,                      /* Skip type checking of declaration files */
+    "resolveJsonModule": true                  /* Allow importing JSON modules */
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
+
